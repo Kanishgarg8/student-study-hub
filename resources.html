@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MRZJQKW4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+    </script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Find college study resources and contact Student Study Hub with questions or suggestions.">
+    <meta name="keywords" content="college study tips, study planning, notes, exam preparation">
+    <title>Student Study Hub | Resources and Contact</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <span class="logo" aria-hidden="true">SSH</span>
+            <div>
+                <h1>Student Study Hub</h1>
+                <p>Study tips, note-taking methods, and exam preparation</p>
+            </div>
+        </header>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="planning.html">Study Planning</a>
+            <a href="notes.html">Note-Taking</a>
+            <a href="exams.html">Exam Preparation</a>
+            <a href="resources.html" aria-current="page">Resources and Contact</a>
+        </nav>
+        <main>
+            <h2>Resources and Contact</h2>
+            <div class="intro">
+                <img src="study-tools.svg" width="600" height="360" alt="Three study tools: a calendar for planning, a notebook for ideas, and a checklist for review.">
+                <section>
+                    <h2>Find the help you need</h2>
+                    <p>Use these resources when you want another explanation or a new study method. Start with one
+                        idea, try it in a class, and adjust it to fit your schedule.</p>
+                    <p>Your instructor, teaching assistant, and campus tutoring center can help with questions about
+                        a specific course. This website shares general study ideas.</p>
+                </section>
+            </div>
+            <section>
+                <h2>Study resources</h2>
+                <ul>
+                    <li><a href="https://learningcenter.unc.edu/tips-and-tools/">UNC Learning Center</a>: guides to planning, reading, notes, and exam review.</li>
+                    <li><a href="https://lsc.cornell.edu/how-to-study/">Cornell Learning Strategies Center</a>: study methods and note-taking examples.</li>
+                    <li><a href="https://tutoring.asu.edu/">ASU Academic Support Network</a>: tutoring and academic support for ASU students.</li>
+                </ul>
+            </section>
+            <section>
+                <h2>Send a question or suggestion</h2>
+                <p>Suggest a study topic or ask a question about the site. This practice form does not send or save
+                    messages. To contact me, email <a href="mailto:kgarg20@asu.edu">kgarg20@asu.edu</a>.</p>
+                <form action="#" method="get">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                    <label for="topic">Topic</label>
+                    <input type="text" id="topic" name="topic" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+                <p id="form-status" role="status"></p>
+            </section>
+            <p>Google Analytics records visits and page use on this site. Please do not enter private information in the practice form.</p>
+        </main>
+        <footer>
+            <p><a href="index.html">Home</a> | <a href="resources.html">Resources and Contact</a></p>
+            <p>Contact: <a href="mailto:kgarg20@asu.edu">kgarg20@asu.edu</a></p>
+            <p>Copyright &copy; 2026 Student Study Hub</p>
+        </footer>
+    </div>
+    <script>
+        document.querySelector('form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            document.getElementById('form-status').textContent = 'This is a practice form. Please use the email link to send your message.';
+        });
+    </script>
+</body>
+</html>
